@@ -1,0 +1,13 @@
+
+ .everyoneint{
+    box-sizing: border-box;
+    margin: 0;
+    background-color: #efefef;
+    font-family: "Fredoka", sans-serif;
+ flex:40%
+  }
+  .nameofgame{
+    
+    text-align: center;
+  }
+ 
